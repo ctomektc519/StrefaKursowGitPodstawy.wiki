@@ -1,1 +1,1 @@
-aaa aaa
+Pasek boczny tzn - sidebar
