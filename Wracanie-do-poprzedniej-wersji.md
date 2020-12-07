@@ -4,10 +4,10 @@ Nigdy nie miałem takich przygód, ale w gicie (chyba :wink: nic nie ginie, wię
 
 Żeby je odzyskać musisz tylko znać ich nazwy. Spróbuj zobaczyć co pokazuje git log:
 
-# --all pokazuje commity ze wszystkich gałęzi git log --all
+--all pokazuje commity ze wszystkich gałęzi git log --all
 Jeżeli będą tam owe commity, to skopiuj sobie nazwę ostatniego i stwórz na jego podstawie nową gałąź:
 
-# oczywiście recovery, to może być dowolna nazwa nowej gałęzi git checkout -b recovery nazwa_commita
+ oczywiście recovery, to może być dowolna nazwa nowej gałęzi git checkout -b recovery nazwa_commita
 Jeżeli się uda, to powinieneś mieć gałąź, która jest ustawiona na ten commit. Wtedy wystarczy zrobić:
 
 git checkout master git merge recovery
